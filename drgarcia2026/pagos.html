@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Medios de pago electronicos - Dr. Garcia Galvan - Psiquiatra">
+  <meta name="author" content="Dr. Garcia Galvan">
+
+  <title>Medios de Pago - Dr. Garcia Galvan</title>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YcnS/1tMKQ6LFJQ+Z1OpiLRaU8c1Yx1c3PO" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script src="js/precios.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="/img/drgarciabienvenida_dibujo2022.jpg" alt="Dr. Garcia Galvan" width="40" height="40" class="rounded-circle me-2">
+      Dr. Garcia Galvan <span class="text-muted ms-2 fw-normal" style="font-size:0.85rem">Pagos</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPagos" aria-controls="navPagos" aria-expanded="false" aria-label="Abrir menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navPagos">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house me-1"></i>Inicio</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Turnos</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/terapia-on-line">Online</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/consulta-presencial-cba">Presencial</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/consulta-particular">Particular</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/osde">OSDE</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/aptos">Apto / No Apto</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://api.whatsapp.com/send?phone=5493516518301&text=Solicito%20un%20sobreturno">Sobreturno</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modalPrecios">Precios</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contacto</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://api.whatsapp.com/send?phone=5493516518301"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a></li>
+            <li><a class="dropdown-item" href="sms://+543516518301"><i class="bi bi-chat-dots me-1"></i>SMS</a></li>
+            <li><a class="dropdown-item" href="mailto:garcia.luistomasnicolas@gmail.com"><i class="bi bi-envelope me-1"></i>E-mail</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<main id="main-content">
+
+  <!-- Header -->
+  <section class="section" style="padding-top: 2rem; padding-bottom: 2rem;">
+    <div class="container">
+      <h1 class="section-title">Medios de Pago Electronicos</h1>
+      <div class="separator"></div>
+      <div class="notice notice-warning">
+        Los precios por Mercado Pago pueden variar respecto a los publicados, ya que incluyen comisiones del sistema de cobro por tarjetas. Para pagar al valor habitual, utilice <a href="#cbu-pagos">transferencia por CBU</a>.
+      </div>
+    </div>
+  </section>
+
+  <!-- Pagos con Mercado Pago -->
+  <section class="section section-alt" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Columna Principal: Botones de Pago -->
+        <div class="col-lg-7">
+          <h3 class="mb-3"><i class="bi bi-credit-card me-2 text-primary"></i>Pago con Mercado Pago</h3>
+
+          <h6 class="text-uppercase text-muted mb-3">Consultas</h6>
+          <div class="d-grid gap-2 mb-4">
+            <a class="btn btn-primary-custom btn-lg text-start" href="https://mpago.la/2XsdEQM">
+              <i class="bi bi-person me-2"></i> Particular <span class="float-end">$<span data-precio-key="particular" class="precio"></span></span>
+            </a>
+            <a class="btn btn-primary-custom btn-lg text-start" href="https://mpago.la/2sQbxsW">
+              <i class="bi bi-clock-history me-2"></i> Sobreturno <span class="float-end">$<span data-precio-key="sobreturno" class="precio"></span></span>
+            </a>
+            <a class="btn btn-primary-custom btn-lg text-start" href="https://mpago.la/2TkPway">
+              <i class="bi bi-clock me-2"></i> Sobreturno Primera Vez <span class="float-end">$<span data-precio-key="sobreturnoprimero" class="precio"></span></span>
+            </a>
+          </div>
+
+          <h6 class="text-uppercase text-muted mb-3">Certificados e Informes</h6>
+          <div class="d-grid gap-2 mb-4">
+            <a class="btn btn-outline-custom btn-lg text-start" href="https://mpago.la/2feRzA9">
+              <i class="bi bi-file-earmark-check me-2"></i> Apto Psiquiatrico <span class="float-end">$<span data-precio-key="apto" class="precio"></span></span>
+            </a>
+            <a class="btn btn-outline-custom btn-lg text-start" href="https://mpago.la/1yCF87Q">
+              <i class="bi bi-file-medical me-2"></i> Receta / Pedido de Estudios <span class="float-end">$<span data-precio-key="receta" class="precio"></span></span>
+            </a>
+            <a class="btn btn-outline-custom btn-lg text-start" href="https://mpago.la/1nveRXv">
+              <i class="bi bi-file-earmark-text me-2"></i> Certificado <span class="float-end">$<span data-precio-key="certificado" class="precio"></span></span>
+            </a>
+            <a class="btn btn-outline-custom btn-lg text-start" href="https://mpago.la/2BApwiD">
+              <i class="bi bi-file-text me-2"></i> Informe <span class="float-end">$<span data-precio-key="informe" class="precio"></span></span>
+            </a>
+          </div>
+
+          <h6 class="text-uppercase text-muted mb-3">Coseguros y Honorarios Minimos</h6>
+          <div class="d-grid gap-2 mb-4">
+            <a class="btn btn-accent btn-lg text-start" href="https://mpago.la/1P8b4TK">
+              <i class="bi bi-shield-check me-2"></i> OSDE - Coseguro <span class="float-end">$<span data-precio-key="osde" class="precio"></span></span>
+            </a>
+            <a class="btn btn-outline-custom btn-lg text-start" href="https://mpago.la/1jqaB4r">
+              <i class="bi bi-shield me-2"></i> APROSS - Honorario Minimo Etico
+            </a>
+          </div>
+
+          <div class="notice notice-warning mb-3">
+            La cobertura de honorarios por APROSS esta en suspenso. Los socios APROSS deberan abonar <strong>Honorario Minimo Etico</strong>.
+          </div>
+
+          <a class="btn btn-secondary btn-lg w-100 text-start" href="https://link.mercadopago.com.ar/doctorgarcia">
+            <i class="bi bi-input-cursor-text me-2"></i> Pagar Monto de Ingreso Manual
+          </a>
+          <p class="small text-muted mt-1">El pago de monto manual requiere autorizacion previa.</p>
+        </div>
+
+        <!-- Columna Lateral -->
+        <div class="col-lg-5">
+          <!-- WhatsApp -->
+          <div class="payment-card mb-4">
+            <h5><i class="bi bi-whatsapp me-2 text-success"></i>Pago por WhatsApp</h5>
+            <p>Tambien puede solicitar un boton de pago personalizado por WhatsApp.</p>
+            <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send?phone=5493516518301">
+              <i class="bi bi-whatsapp me-1"></i> Pedir Boton de Pago
+            </a>
+          </div>
+
+          <!-- CBU -->
+          <div class="payment-card mb-4" id="cbu-pagos">
+            <h5><i class="bi bi-bank me-2"></i>Transferencia Bancaria</h5>
+
+            <div class="cbu-container">
+              <p class="mb-1"><strong>CUIT:</strong> 23-20532358-9</p>
+              <p class="mb-1"><strong>Banco:</strong> Galicia - Cta. Corriente</p>
+              <p class="mb-1"><strong>Alias:</strong> drgarcia.galicia</p>
+              <p class="mb-2"><strong>CBU:</strong></p>
+              <span class="cbu-value" id="cbuDisplay">0070076420000019583413</span>
+              <input type="hidden" id="cbuInput" value="0070076420000019583413">
+              <div class="mt-2">
+                <button class="btn btn-warning" data-copy-target="cbuInput">
+                  <i class="bi bi-clipboard me-1"></i> Copiar CBU
+                </button>
+              </div>
+              <p class="copy-feedback"><i class="bi bi-check-circle me-1"></i> CBU copiado</p>
+            </div>
+          </div>
+
+          <!-- Nota OSDE -->
+          <div class="notice notice-info">
+            Los coseguros OSDE se deben pagar <strong>al momento de la reserva</strong> del turno. No se reembolsaran ni asociaran a siguiente turno en caso de ausencia sin aviso o cancelacion sobre la hora.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL PRECIOS (reutilizado de index) -->
+<div class="modal fade" id="modalPrecios" tabindex="-1" aria-labelledby="modalPreciosLabel2" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalPreciosLabel2">Honorarios - <span data-precio-key="mes" class="precio">2026</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <div class="pricing-item">
+          <span class="precio-label">Consulta Particular</span>
+          <span class="precio-valor">$<span data-precio-key="particular" class="precio"></span></span>
+        </div>
+        <div class="pricing-item">
+          <span class="precio-label">Sobreturno</span>
+          <span class="precio-valor">$<span data-precio-key="sobreturno" class="precio"></span></span>
+        </div>
+        <div class="pricing-item">
+          <span class="precio-label">Online</span>
+          <span class="precio-valor">$<span data-precio-key="online" class="precio"></span></span>
+        </div>
+        <div class="pricing-item">
+          <span class="precio-label">Receta</span>
+          <span class="precio-valor">$<span data-precio-key="receta" class="precio"></span></span>
+        </div>
+        <div class="pricing-item">
+          <span class="precio-label">OSDE Copago</span>
+          <span class="precio-valor">$<span data-precio-key="osde" class="precio"></span></span>
+        </div>
+        <div class="pricing-item">
+          <span class="precio-label">Internacional</span>
+          <span class="precio-valor">USD 50 / EUR 50</span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Dr. Garcia Galvan</h5>
+        <p class="small">Medico Psiquiatra | Santa Rosa 930 - 1 C, Cordoba</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <a class="btn btn-sm btn-outline-light me-1" href="index.html">Inicio</a>
+        <a class="btn btn-sm btn-outline-light me-1" href="https://api.whatsapp.com/send?phone=5493516518301">WhatsApp</a>
+        <a class="btn btn-sm btn-outline-light" href="mailto:garcia.luistomasnicolas@gmail.com">E-mail</a>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      drgarcia.ar &copy; 2026
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
