@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dr. Luis T. N. Garcia Galvan - Medico Psiquiatra en Cordoba, Argentina. Especialista en trastornos de ansiedad, panico, fobias, estres. Terapia cognitiva y psicofarmacoterapia. Atencion presencial y telemedicina.">
+  <meta name="keywords" content="psiquiatra cordoba, psiquiatra argentina, medico psiquiatra, terapia cognitiva, ansiedad, panico, fobias, depresion, telemedicina, OSDE, consultorio online">
+  <meta name="author" content="Dr. Luis Tomas Nicolas Garcia Galvan">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dr. Garcia Galvan - Psiquiatra en Cordoba">
+  <meta property="og:description" content="Medico Psiquiatra especialista en trastornos de ansiedad. Atencion presencial en Cordoba y consultas online.">
+  <meta property="og:url" content="https://drgarcia.ar">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Dr. Luis Tomas Nicolas Garcia Galvan",
+    "description": "Medico Psiquiatra especialista en trastornos de ansiedad, panico, fobias. Terapia cognitiva y psicofarmacoterapia.",
+    "url": "https://drgarcia.ar",
+    "telephone": "+54-351-651-8301",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Santa Rosa 930, 1 C",
+      "addressLocality": "Cordoba",
+      "addressRegion": "Cordoba",
+      "addressCountry": "AR"
+    },
+    "medicalSpecialty": "Psychiatry",
+    "availableService": [
+      { "@type": "MedicalTherapy", "name": "Terapia Cognitiva" },
+      { "@type": "MedicalTherapy", "name": "Psicofarmacoterapia" },
+      { "@type": "MedicalTherapy", "name": "Telemedicina" }
+    ]
+  }
+  </script>
+
+  <title>Dr. Garcia Galvan - Psiquiatra en Cordoba | Ansiedad, Panico, Fobias</title>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YcnS/1tMKQ6LFJQ+Z1OpiLRaU8c1Yx1c3PO" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/styles.css" rel="stylesheet">
+  <!-- Precios -->
+  <script src="js/precios.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<!-- Skip to Content (Accessibility) -->
+<a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg sticky-top" id="top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="/img/drgarciabienvenida_dibujo2022.jpg" alt="Dr. Garcia Galvan" width="50" height="50" class="rounded-circle me-2">
+      Dr. Garcia Galvan
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Abrir menu de navegacion">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+
+        <!-- Turnos -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Turnos</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/terapia-on-line"><i class="bi bi-camera-video me-2"></i>Consulta Online</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/consulta-presencial-cba"><i class="bi bi-building me-2"></i>Presencial - Cordoba</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/consulta-particular"><i class="bi bi-person me-2"></i>Particular</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/osde"><i class="bi bi-shield-check me-2"></i>OSDE</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/aptos"><i class="bi bi-file-earmark-check me-2"></i>Apto / No Apto</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modalSobreturno"><i class="bi bi-clock-history me-2"></i>Sobreturno</a></li>
+            <li><a class="dropdown-item" href="https://calendly.com/turnos/consulta-a-distancia-internacional"><i class="bi bi-globe me-2"></i>Internacional</a></li>
+          </ul>
+        </li>
+
+        <!-- Precios -->
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modalPrecios">Precios</a>
+        </li>
+
+        <!-- Pagos -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pagos</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="pagos.html"><i class="bi bi-credit-card me-2"></i>Medios de Pago</a></li>
+            <li><a class="dropdown-item" href="#cbu"><i class="bi bi-bank me-2"></i>Transferencia / CBU</a></li>
+          </ul>
+        </li>
+
+        <!-- Info -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Info</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#antecedentes">Antecedentes</a></li>
+            <li><a class="dropdown-item" href="#perfil">Perfil Asistencial</a></li>
+            <li><a class="dropdown-item" href="#publicaciones">Publicaciones</a></li>
+          </ul>
+        </li>
+
+        <!-- Contacto -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contacto</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://api.whatsapp.com/send?phone=5493516518301"><i class="bi bi-whatsapp me-2"></i>WhatsApp</a></li>
+            <li><a class="dropdown-item" href="sms://+543516518301"><i class="bi bi-chat-dots me-2"></i>SMS</a></li>
+            <li><a class="dropdown-item" href="mailto:garcia.luistomasnicolas@gmail.com"><i class="bi bi-envelope me-2"></i>E-mail</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero-section" id="main-content">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <span class="hero-badge mb-3">Psiquiatria | Terapia Cognitiva</span>
+        <h1 class="mt-2">Dr. Luis T. N. Garcia Galvan</h1>
+        <p class="lead">Medico Psiquiatra &mdash; Especialista en Trastornos de Ansiedad, Panico, Fobias y Estres. Atencion presencial en Cordoba y consulta online.</p>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <a class="btn btn-light btn-lg" href="https://calendly.com/turnos/terapia-on-line" role="button">
+            <i class="bi bi-camera-video me-1"></i> Turno Online
+          </a>
+          <a class="btn btn-outline-light btn-lg" href="https://calendly.com/turnos/consulta-presencial-cba" role="button">
+            <i class="bi bi-building me-1"></i> Turno Presencial
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center mt-4 mt-lg-0">
+        <div class="doctor-card">
+          <img src="/img/drgarcia.jpg" alt="Foto del Dr. Garcia Galvan">
+          <h5>Mgtr. Luis T. N. Garcia Galvan</h5>
+          <p class="text-muted mb-1">Medico Cirujano (UNC, 1995)</p>
+          <p class="text-muted mb-1">Especialista en Psiquiatria (UNC)</p>
+          <p class="text-muted mb-0">Magister en Drogodependencias</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ATENCION ============ -->
+<section class="section" id="atencion">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h2 class="section-title">Atencion</h2>
+        <div class="separator"></div>
+
+        <div class="notice notice-info mb-3">
+          <strong>Presencial en Cordoba:</strong> Jueves y Sabados<br>
+          <strong>Online (Telemedicina):</strong> Lunes a Sabados
+        </div>
+
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <a class="btn btn-primary-custom" href="#" data-bs-toggle="modal" data-bs-target="#modalPrecios">
+            <i class="bi bi-tag me-1"></i> Honorarios <span class="badge bg-light text-dark ms-1">
+              <span data-precio-key="mes" class="precio">2026</span>
+            </span>
+          </a>
+          <a class="btn btn-accent" href="https://forms.gle/EYXKpKsAGqwgCBDMA">
+            <i class="bi bi-file-medical me-1"></i> Solicitar Receta
+          </a>
+          <a class="btn btn-outline-custom" href="pagos.html">
+            <i class="bi bi-credit-card me-1"></i> Medios de Pago
+          </a>
+        </div>
+
+        <a class="btn btn-outline-custom btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSeeHAN0pZNzAa9ujrCaUzDqIA6ewTRaaWHbNZizakVwh0vgLA/viewform?usp=sf_link">
+          <i class="bi bi-hourglass-split me-1"></i> Lista de Espera | Terapia
+        </a>
+      </div>
+
+      <div class="col-lg-6">
+        <h2 class="section-title" id="turnos">Turnos</h2>
+        <div class="separator"></div>
+
+        <div class="turnos-grid">
+          <a class="btn btn-primary-custom" href="https://calendar.app.google/iosoXqjYxBDp27vq8" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Solo pacientes con turno semanal o quincenal">
+            <i class="bi bi-star me-1"></i> Pacientes Frecuentes
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/terapia-on-line">
+            <i class="bi bi-camera-video me-1"></i> Consulta Online
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/consulta-presencial-cba">
+            <i class="bi bi-building me-1"></i> Presencial - Cordoba
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/consulta-particular">
+            <i class="bi bi-person me-1"></i> Particular
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/osde">
+            <i class="bi bi-shield-check me-1"></i> OSDE
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/apross">
+            <i class="bi bi-shield me-1"></i> APROSS | Hon. Etico
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/aptos">
+            <i class="bi bi-file-earmark-check me-1"></i> Apto / No Apto
+          </a>
+          <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send?phone=5493516518301&text=Solicito%20un%20sobreturno%20particular">
+            <i class="bi bi-clock-history me-1"></i> Sobreturno
+          </a>
+          <a class="btn btn-outline-custom" href="https://calendly.com/turnos/turno-breve-control-farmacologico">
+            <i class="bi bi-capsule me-1"></i> Control Breve Online
+          </a>
+          <a class="btn btn-primary-custom" href="https://calendly.com/turnos/consulta-a-distancia-internacional">
+            <i class="bi bi-globe me-1"></i> Internacional
+          </a>
+        </div>
+
+        <div class="mt-3">
+          <a class="btn btn-sm btn-outline-secondary" href="#cancelar">
+            <i class="bi bi-x-circle me-1"></i> Cancelar un turno
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO & LUGARES ============ -->
+<section class="section section-alt" id="contacto">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h2 class="section-title">Contacto</h2>
+        <div class="separator"></div>
+        <p>Envie texto por los medios de comunicacion electronica publicados en este sitio. Las llamadas telefonicas no pueden atenderse durante las consultas en curso; recibira un mensaje de texto con la informacion necesaria.</p>
+
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send?phone=5493516518301">
+            <i class="bi bi-whatsapp me-1"></i> WhatsApp
+          </a>
+          <a class="btn btn-outline-custom" href="sms://+543516518301">
+            <i class="bi bi-chat-dots me-1"></i> SMS
+          </a>
+          <a class="btn btn-outline-custom" href="mailto:garcia.luistomasnicolas@gmail.com">
+            <i class="bi bi-envelope me-1"></i> E-mail
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <h2 class="section-title">Lugares de Atencion</h2>
+        <div class="separator"></div>
+        <div class="row g-3">
+          <div class="col-sm-4">
+            <a href="https://goo.gl/maps/t8VPqvmSy6PrtRgT8" class="text-decoration-none">
+              <div class="location-card">
+                <div class="location-icon"><i class="bi bi-geo-alt-fill text-primary"></i></div>
+                <strong>Cordoba</strong>
+                <p class="text-muted small mb-0">Santa Rosa 930 - 1 C</p>
+              </div>
+            </a>
+          </div>
+          <div class="col-sm-4">
+            <a href="https://calendly.com/turnos/terapia-on-line" class="text-decoration-none">
+              <div class="location-card">
+                <div class="location-icon"><i class="bi bi-laptop text-primary"></i></div>
+                <strong>Telemedicina</strong>
+                <p class="text-muted small mb-0">UTC-3</p>
+              </div>
+            </a>
+          </div>
+          <div class="col-sm-4">
+            <div class="location-card">
+              <div class="location-icon"><i class="bi bi-geo-alt text-primary"></i></div>
+              <strong>Buenos Aires</strong>
+              <p class="text-muted small mb-0">Zona Vicente Lopez</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CBU / PAGOS ============ -->
+<section class="section" id="cbu">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h2 class="section-title">Pago por Transferencia</h2>
+        <div class="separator"></div>
+
+        <div class="cbu-container">
+          <p class="mb-1"><strong>CUIT:</strong> 23-20532358-9</p>
+          <p class="mb-1"><strong>Banco:</strong> Galicia - Cuenta Corriente</p>
+          <p class="mb-1"><strong>Alias:</strong> drgarcia.galicia</p>
+          <p class="mb-2"><strong>CBU:</strong></p>
+          <div class="d-flex align-items-center flex-wrap gap-2">
+            <span class="cbu-value" id="cbuValue">0070076420000019583413</span>
+            <input type="hidden" id="cbuInput" value="0070076420000019583413">
+            <button class="btn btn-warning" data-copy-target="cbuInput">
+              <i class="bi bi-clipboard me-1"></i> Copiar CBU
+            </button>
+          </div>
+          <p class="copy-feedback"><i class="bi bi-check-circle me-1"></i> CBU copiado al portapapeles</p>
+        </div>
+
+        <div class="mt-3 text-center">
+          <a class="btn btn-outline-custom" href="pagos.html">
+            <i class="bi bi-credit-card me-1"></i> Otros Medios de Pago
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERFIL PROFESIONAL ============ -->
+<section class="section section-alt" id="perfil">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h2 class="section-title">Perfil Asistencial</h2>
+        <div class="separator"></div>
+
+        <h5>Enfoque diagnostico y tratamiento:</h5>
+        <p>Servicio de Psiquiatria en consultorio privado y online para pacientes ambulatorios (que no requieran internacion).</p>
+
+        <ul class="list-unstyled mb-3">
+          <li class="mb-1"><i class="bi bi-check-circle text-success me-1"></i> Neurociencia Cognitiva</li>
+          <li class="mb-1"><i class="bi bi-check-circle text-success me-1"></i> Neuroergonomia y Ergonomia Cognitiva</li>
+          <li class="mb-1"><i class="bi bi-check-circle text-success me-1"></i> Higiene Cognitiva</li>
+          <li class="mb-1"><i class="bi bi-check-circle text-success me-1"></i> Meta Aprendizaje y Memoria</li>
+          <li class="mb-1"><i class="bi bi-check-circle text-success me-1"></i> Terapia Cognitiva</li>
+        </ul>
+
+        <h5>Grupo etario:</h5>
+        <p>Pacientes de 18 anos en adelante.</p>
+
+        <h5>Tipos de prestacion:</h5>
+        <ul class="list-unstyled mb-3">
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Entrevista Psiquiatrica Clinica</li>
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Aptos: laborales, academicos, fuerzas de seguridad, ANAC, carnet de conducir</li>
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Psicofarmacoterapia</li>
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Psicoterapia individual, grupal, de pareja y familiar</li>
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Asesoramiento en Salud Mental</li>
+          <li class="mb-1"><i class="bi bi-arrow-right-circle me-1 text-primary"></i> Segunda Opinion Medica</li>
+        </ul>
+
+        <h5>Obras sociales:</h5>
+        <p>Prestador directo de <strong>OSDE</strong> (desde 2007).</p>
+
+        <h5>Subespecializacion:</h5>
+        <p><strong>Trastornos de Ansiedad</strong> en todo su espectro: Panico, Fobias (CIE-10: F40, F41, F42, F44, F45), Depresion.</p>
+      </div>
+
+      <div class="col-lg-6">
+        <h5>Exclusiones:</h5>
+        <div class="notice notice-warning mb-4">
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1"><i class="bi bi-x-circle text-danger me-1"></i> <strong>No</strong> atiende urgencias</li>
+            <li class="mb-1"><i class="bi bi-x-circle text-danger me-1"></i> <strong>No</strong> atiende a domicilio</li>
+            <li class="mb-1"><i class="bi bi-x-circle text-danger me-1"></i> <strong>No</strong> atiende adicciones ni alcoholismo</li>
+            <li class="mb-1"><i class="bi bi-x-circle text-danger me-1"></i> <strong>No</strong> atiende psiquiatria infantil</li>
+            <li class="mb-0"><i class="bi bi-x-circle text-danger me-1"></i> <strong>No</strong> atiende trastornos alimentarios</li>
+          </ul>
+        </div>
+
+        <h2 class="section-title">Titulos Obtenidos</h2>
+        <div class="separator"></div>
+        <div class="timeline-item">
+          <strong>Medico Cirujano</strong> | UNC | 1995<br>
+          <small class="text-muted">Universidad Nacional de Cordoba</small>
+        </div>
+        <div class="timeline-item">
+          <strong>Especialista en Psiquiatria</strong> | CMPC | 2003<br>
+          <small class="text-muted">Consejo de Medicos de la Prov. de Cordoba</small>
+        </div>
+        <div class="timeline-item">
+          <strong>Magister en Drogodependencias</strong> | UNC | 2015
+        </div>
+        <div class="timeline-item">
+          <strong>Especialista Universitario en Psiquiatria</strong> | UNC | 2015
+        </div>
+
+        <h5 class="mt-4">Antecedentes Laborales:</h5>
+        <div class="timeline-item">
+          <strong>Ex Medico de Planta - Hospital Neuropsiquiatrico Provincial</strong> | CBA | 1996-2005
+        </div>
+        <div class="timeline-item">
+          <strong>Ex Medico Psiquiatra - Hospital Privado</strong> | CBA | 2000-2005
+        </div>
+        <div class="timeline-item">
+          <strong>Telemedicina</strong> | Desde 2010<br>
+          <small class="text-muted">Entrevistas diagnosticas y psicoterapia remota a nivel nacional e internacional</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HISTORIA PROFESIONAL ============ -->
+<section class="section" id="antecedentes">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10">
+        <h2 class="section-title">Historia Profesional</h2>
+        <div class="separator"></div>
+
+        <div class="accordion" id="accordionHistoria">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hist1" aria-expanded="false" aria-controls="hist1">
+                Formacion y Hospital Neuropsiquiatrico (1996-2005)
+              </button>
+            </h2>
+            <div id="hist1" class="accordion-collapse collapse" data-bs-parent="#accordionHistoria">
+              <div class="accordion-body">
+                <p>Practica en Hospital Neuropsiquiatrico Provincial de Cordoba, cumpliendo funciones de medico Psiquiatra en Formacion: guardia semanal de 24 hs, consultorio externo, reunion de equipo interdisciplinario y pabellon de internados con supervision (35hs semanales) desde el 1 de Junio de 1996 hasta el 31 de Mayo de 1997.</p>
+                <p>Medico Agregado Ad-honorem en servicio de Psiquiatria del Centro de Asistencia Integral en Salud Mental desde Mayo de 1997 hasta Julio de 1999. Regimen de 28 hs semanales. Funciones en Guardia, Internado y Consultorio Externo.</p>
+                <p>JTP Ad-honorem en la Catedra de Clinica Psiquiatrica del Hospital Nacional de Clinicas UNC durante 1997.</p>
+                <p>Medico psiquiatra del Hospital Neuropsiquiatrico Provincial de Cordoba. Equipo interdisciplinario N.1: guardia de 24 hs, internado y consultorio externo (35 hs). Cargo suplente desde Agosto de 1999 hasta Julio de 2004.</p>
+                <p>Coordinador terapeutico del taller de musica del Area de Rehabilitacion del Hospital Neuropsiquiatrico Provincial. Marzo a Noviembre del 2001 y 2002.</p>
+                <p>Miembro Fundador de la Comision de Informatica y Salud del Hospital Neuropsiquiatrico Provincial. Junio 2002 a 2004.</p>
+                <p>Vocal Titular en el Comite de Capacitacion, Docencia e Investigacion del Hospital Neuropsiquiatrico Provincial. 2003.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hist2" aria-expanded="false" aria-controls="hist2">
+                Clinicas Privadas y PAMI (1997-2008)
+              </button>
+            </h2>
+            <div id="hist2" class="accordion-collapse collapse" data-bs-parent="#accordionHistoria">
+              <div class="accordion-body">
+                <p>Medico de Guardia en Clinica Privada Saint Michel (Servicio de Clinica Medica): Febrero de 1997 hasta Abril de 1998.</p>
+                <p>Medico de Guardia en Clinica Privada Saint Michel (Servicio de Psiquiatria): Febrero de 1997 hasta Julio de 1999. Asistencia a internado y consultorio de guardia con promedio de 24 hs semanales.</p>
+                <p>Medico Servicio de Psiquiatria red prestacional PAMI (FACAP). Clinica Modelo, Rio Tercero. Consultorio externo 20hs semanales (120 consultas mensuales). Abril 1998 a Noviembre 2002. Cobertura a 50.000 afiliados.</p>
+                <p>Medico Psiquiatra del Servicio de Psiquiatria del Hospital Privado de Cordoba. 25 horas semanales. Consultorio externo, interconsultas, guardia pasiva. Agosto 2004 a Diciembre 2008.</p>
+                <p>Docente de la Residencia en Psiquiatria del Hospital Privado de Cordoba desde Julio del 2007.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hist3" aria-expanded="false" aria-controls="hist3">
+                Practica Privada y Fundacion Tranqui (2007-Presente)
+              </button>
+            </h2>
+            <div id="hist3" class="accordion-collapse collapse" data-bs-parent="#accordionHistoria">
+              <div class="accordion-body">
+                <p>Psiquiatra Prestador directo de OSDE desde Julio del 2007. Tratamientos especializados de trastornos de ansiedad y asociados (fobias, panico).</p>
+                <p>Director del Servicio de Psiquiatria de tranqui.com.ar desde 2008 al 2010.</p>
+                <p>Presidente de la Fundacion Tranqui (Personeria Juridica 219-A-10) desde Junio del 2010 a Julio de 2013.</p>
+                <p>Practica en Telemedicina desde 2010 - entrevistas diagnosticas y psicoterapia remota internacional.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICACIONES ============ -->
+<section class="section section-alt" id="publicaciones">
+  <div class="container">
+    <h2 class="section-title">Publicaciones</h2>
+    <div class="separator"></div>
+
+    <div class="row">
+      <div class="col-lg-10">
+        <ol class="list-group list-group-numbered">
+          <li class="list-group-item">&laquo;Los que no se relajan ni en verano&raquo; - La Voz del Interior, Seccion Salud (06/01/2010)</li>
+          <li class="list-group-item">&laquo;El placer de andar lento&raquo; / &laquo;Vacaciones idealizadas&raquo; - La Voz del Interior, Seccion Vos (12/01/2010)</li>
+          <li class="list-group-item">&laquo;Simples o complicados?&raquo; - Test de Rigidez Mental - La Voz del Interior (13/04/2010)</li>
+          <li class="list-group-item">&laquo;Como se cocina la tension por el futbol&raquo; - La Voz del Interior, Seccion Salud (09/06/2010)</li>
+          <li class="list-group-item">&laquo;Para mirar el mundial sin infartarse&raquo; - La Voz del Interior (16/07/2010)</li>
+          <li class="list-group-item">&laquo;Tomatelo con calma&raquo; / &laquo;Estrategias antirrabia&raquo; - La Voz del Interior (07/09/2010)</li>
+          <li class="list-group-item">&laquo;Balance de fin de ano&raquo; - La Voz del Interior, Seccion Vos (30/11/2010)</li>
+          <li class="list-group-item">&laquo;Ansiedad: Bajar un cambio&raquo; - La Voz del Interior, Seccion Vos (28/06/2011)</li>
+          <li class="list-group-item">&laquo;Fobias: De eso si se habla&raquo; - La Voz del Interior (06/09/2011)</li>
+          <li class="list-group-item">&laquo;Sos un hombre sensible?&raquo; - La Voz del Interior, Seccion Vos (07/11/2011)</li>
+          <li class="list-group-item">&laquo;Es necesario vivir en un entorno amigable&raquo; - La Voz del Interior, Suplemento Salud (09/05/2012)</li>
+          <li class="list-group-item">&laquo;Como reducir el estres de la mudanza&raquo; - La Voz del Interior, Suplemento Salud (20/02/2013)</li>
+          <li class="list-group-item">&laquo;Cuando el estres moja&raquo; - La Voz del Interior, Suplemento Salud (18/07/2013)</li>
+          <li class="list-group-item">Sitio web Fundacion Tranqui - www.tranqui.org (2010-2013). Contenidos de divulgacion, educacion y prevencion.</li>
+          <li class="list-group-item"><strong>Tesis:</strong> Trastorno por deficit de atencion con hiperactividad y el consumo de sustancias - Magister en Drogadependencia, UNC (2013)</li>
+          <li class="list-group-item">&laquo;Esta crisis deberia darle el certificado de defuncion a la vieja receta medica en papel&raquo; - Infonegocios (23/03/2020)</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CANCELAR TURNO ============ -->
+<section class="section" id="cancelar">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h2 class="section-title">Como Cancelar un Turno</h2>
+        <div class="separator"></div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="payment-card">
+              <h5><i class="bi bi-envelope-open me-1"></i> Metodo Directo</h5>
+              <p class="small text-muted">Para turnos tomados por la web</p>
+              <p>Ingrese a su app de correo electronico, busque la palabra "turno" y encontrara el correo de confirmacion con el boton para cancelar o reprogramar. Funciona 24 hs, los 365 dias.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="payment-card">
+              <h5><i class="bi bi-chat-dots me-1"></i> Metodo Indirecto</h5>
+              <p class="small text-muted">Para turnos periodicos (psicoterapia)</p>
+              <p>Envie un mensaje de WhatsApp de cancelacion con los datos del turno. Requiere confirmacion del profesional.</p>
+              <a class="btn btn-whatsapp btn-sm mt-2" href="https://api.whatsapp.com/send?phone=5493516518301&text=Solicito%20cancelar%20mi%20turno">
+                <i class="bi bi-whatsapp me-1"></i> Cancelar por WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODAL PRECIOS ============ -->
+<div class="modal fade" id="modalPrecios" tabindex="-1" aria-labelledby="modalPreciosLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalPreciosLabel">Honorarios - <span data-precio-key="mes" class="precio">2026</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <div class="accordion" id="accordionPrecios">
+          <!-- Consultas -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#preciosConsultas" aria-expanded="true" aria-controls="preciosConsultas">
+                Consultas, Recetas, Certificados
+              </button>
+            </h2>
+            <div id="preciosConsultas" class="accordion-collapse collapse show" data-bs-parent="#accordionPrecios">
+              <div class="accordion-body">
+                <div class="pricing-item">
+                  <span class="precio-label">Primera Consulta Particular</span>
+                  <span class="precio-valor">$<span data-precio-key="primera" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Consulta Particular / Psicoterapia</span>
+                  <span class="precio-valor">$<span data-precio-key="particular" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Sobreturno Particular</span>
+                  <span class="precio-valor">$<span data-precio-key="sobreturno" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Primer Sobreturno</span>
+                  <span class="precio-valor">$<span data-precio-key="sobreturnoprimero" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Receta Fuera de Turno</span>
+                  <span class="precio-valor">$<span data-precio-key="receta" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Certificados</span>
+                  <span class="precio-valor">$<span data-precio-key="certificado" class="precio"></span></span>
+                </div>
+
+                <hr>
+                <p class="small text-muted"><strong>Consulta Particular:</strong> consulta SIN recurrencia semanal. Se denomina Psicoterapia a toda consulta con frecuencia fija (semanal o quincenal).</p>
+                <p class="small text-muted"><strong>OSDE:</strong> brinda cobertura a 30 sesiones anuales. Todos los planes tienen copago.</p>
+                <p class="small text-muted"><strong>Receta Fuera de Turno:</strong> receta solicitada 7 dias despues del turno.</p>
+                <p class="small text-muted"><strong>Sobreturno:</strong> consulta otorgada fuera de horario de agenda o en forma manual.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aptos -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preciosAptos" aria-expanded="false" aria-controls="preciosAptos">
+                Apto Psiquiatrico / No Aptos
+              </button>
+            </h2>
+            <div id="preciosAptos" class="accordion-collapse collapse" data-bs-parent="#accordionPrecios">
+              <div class="accordion-body">
+                <div class="pricing-item">
+                  <span class="precio-label">Apto Psiquiatrico - Laboral y Academico</span>
+                  <span class="precio-valor">$<span data-precio-key="apto" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Apto Psiquiatrico - Actividad Aeronautica ANAC</span>
+                  <span class="precio-valor">$<span data-precio-key="aptoanac" class="precio"></span></span>
+                </div>
+                <div class="pricing-item">
+                  <span class="precio-label">Apto - Fuerzas de Seguridad con Portacion</span>
+                  <span class="precio-valor">$<span data-precio-key="portacion" class="precio"></span></span>
+                </div>
+                <p class="small text-muted mt-2">El valor de portacion incluye dos consultas psiquiatricas en dias no consecutivos y el informe.</p>
+                <div class="pricing-item">
+                  <span class="precio-label">No Apto ("Carpeta Medica")</span>
+                  <span class="precio-valor">$<span data-precio-key="noapto" class="precio"></span></span>
+                </div>
+                <p class="small text-muted">Incluye precio de una consulta particular mas el certificado. Habitualmente 30 dias de reposo.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- OSDE -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preciosOsde" aria-expanded="false" aria-controls="preciosOsde">
+                Copago OSDE - Todos los Planes
+              </button>
+            </h2>
+            <div id="preciosOsde" class="accordion-collapse collapse" data-bs-parent="#accordionPrecios">
+              <div class="accordion-body">
+                <div class="pricing-item">
+                  <span class="precio-label">OSDE - Copago</span>
+                  <span class="precio-valor">$<span data-precio-key="osde" class="precio"></span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Informes -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preciosInformes" aria-expanded="false" aria-controls="preciosInformes">
+                Informes Psiquiatricos
+              </button>
+            </h2>
+            <div id="preciosInformes" class="accordion-collapse collapse" data-bs-parent="#accordionPrecios">
+              <div class="accordion-body">
+                <div class="pricing-item">
+                  <span class="precio-label">Informe (por carilla)</span>
+                  <span class="precio-valor">$<span data-precio-key="informe" class="precio"></span></span>
+                </div>
+                <p class="small text-muted">Valor estimativo dependiendo la complejidad (estimacion de una hora medica por carilla).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Internacional -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preciosInternacional" aria-expanded="false" aria-controls="preciosInternacional">
+                Consulta Internacional
+              </button>
+            </h2>
+            <div id="preciosInternacional" class="accordion-collapse collapse" data-bs-parent="#accordionPrecios">
+              <div class="accordion-body">
+                <div class="pricing-item">
+                  <span class="precio-label">Consulta Internacional</span>
+                  <span class="precio-valor">USD 50 / EUR 50</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-primary-custom" href="pagos.html"><i class="bi bi-credit-card me-1"></i> Medios de Pago</a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL SOBRETURNO ============ -->
+<div class="modal fade" id="modalSobreturno" tabindex="-1" aria-labelledby="modalSobreturnoLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalSobreturnoLabel">Sobreturnos</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <div class="notice notice-warning mb-3">
+          <p>Los sobreturnos y turnos de asignacion manual <strong>no se reservan</strong> y se agendan cuando se recibe el comprobante de pago por WhatsApp o e-mail.</p>
+          <p>Para solicitar un sobreturno debe enviar el <a href="https://mpago.la/2sQbxsW">comprobante de pago</a> por WhatsApp.</p>
+          <p class="mb-0">Se otorgara dentro de las 72 hs de recibir el comprobante, en horario fuera de agenda.</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send?phone=5493516518301&text=Solicito%20un%20sobreturno%20particular%20-%20envio%20comprobante%20de%20pago">
+          <i class="bi bi-whatsapp me-1"></i> Solicitar Sobreturno
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5>Dr. Garcia Galvan</h5>
+        <p class="small">Medico Psiquiatra<br>Santa Rosa 930 - 1 C, Cordoba<br>MP Cordoba | MP Buenos Aires</p>
+        <a href="https://qr.afip.gob.ar/?qr=Hn3LOYA_HLviIO5j7gChSw,," target="_blank" rel="noopener noreferrer">
+          <img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" alt="AFIP Data Fiscal" width="50" height="65">
+        </a>
+      </div>
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5>Enlaces Rapidos</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#turnos">Turnos</a></li>
+          <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalPrecios">Precios</a></li>
+          <li><a href="pagos.html">Medios de Pago</a></li>
+          <li><a href="#perfil">Perfil Asistencial</a></li>
+          <li><a href="#publicaciones">Publicaciones</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contacto</h5>
+        <ul class="list-unstyled small">
+          <li><a href="https://api.whatsapp.com/send?phone=5493516518301"><i class="bi bi-whatsapp me-1"></i> WhatsApp</a></li>
+          <li><a href="sms://+543516518301"><i class="bi bi-chat-dots me-1"></i> SMS</a></li>
+          <li><a href="mailto:garcia.luistomasnicolas@gmail.com"><i class="bi bi-envelope me-1"></i> E-mail</a></li>
+        </ul>
+        <a href="/img/QR_VCARD_DRNG.png">
+          <img src="/img/QR_VCARD_DRNG.png" alt="QR Contacto" width="80" height="80" class="mt-1">
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      drgarcia.ar &copy; 2026
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
